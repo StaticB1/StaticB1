@@ -87,7 +87,7 @@ of NVIDIA Inception.
     <td align="center" valign="top" width="25%">
       <a href="https://afrirate.statotec.com"><img src="assets/products/afrirate.png" width="72" alt="AfriRate"></a><br>
       <b><a href="https://afrirate.statotec.com">AfriRate</a></b><br>
-      <sub>Central-bank rates for 28 African countries, with a free API and an <a href="https://github.com/StaticB1/afrirate-mcp">open-source MCP server</a></sub>
+      <sub>Exchange rates for 52 African countries, with a free API and an <a href="https://github.com/StaticB1/afrirate-mcp">open-source MCP server</a></sub>
     </td>
     <td align="center" valign="top" width="25%">
       <a href="https://torashaout.com"><img src="assets/products/torashaout.png" width="72" alt="ToraShaout"></a><br>
